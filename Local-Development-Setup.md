@@ -3,42 +3,25 @@
 ## Table of Contents
 
 - [Preface](#preface)
-- [Preqreuisites](#prerequisites)
-  - [Python](#python)
-  - [Node.js](#nodejs)
+- [Python](#python)
+- [Node.js](#nodejs)
 - [Visual Studio Code](#visual-studio-code-vscode)
   - [Shell Command](#shell-command)
   - [Extensions](#extensions)
-- [Workflows / Frequently Asked Questions](#workflows--frequently-asked-questions)
 
 ## Preface
 
 This document is intended to be a guide for setting up a local development environment for the project in order to
-enable autocompletion, linting, and testing. Furthermore, it also serves as a guide for common workflows when working on the project.
-
-It is **not** intended to replace the documentation for the tools used in the project. The vast majority of the tools used in this project are _very well documented_, and actively using the documentation for these tools is an excellent way of understanding and resolving issues. The documentation for the most important tools can be found here:
-
-While reading documentation may seem daunting and boring at first, I promise that it is an extremely effective tool and an important skill, so it is worthwhile to learn it.
-
-- Django: https://docs.djangoproject.com/en/3.2/
-- React: https://react.dev
-  - Honorable mentions:
-    - https://react.dev/learn/managing-state
-    - https://react.dev/learn/you-might-not-need-an-effect
-- Next.js: https://nextjs.org/docs
-- Material UI: https://mui.com/material-ui/getting-started/overview/
-- Apollo Client: https://www.apollographql.com/docs/react/
+enable autocompletion, linting, and testing. 
 
 The document assumes that the reader has completed the [Project Installation](https://github.com/rubberdok/indok-web/wiki/Project-Installation). Otherwise,
 complete the [Project Installation](https://github.com/rubberdok/indok-web/wiki/Project-Installation) before returning to this document.
 
-## Prerequisites
-
-### Python
+## Python
 
 Installing the Python dependencies locally enables linting and autocompletion in VSCode, making the local development significantly easier. There are many ways to accomplish this (e.g. devcontainers), but we're just outlining one way to do it here.
 
-#### MacOS/Unix-like
+### MacOS/Unix-like
 
 <details>
 <summary>Click to expand</summary>
@@ -69,7 +52,7 @@ Installing the Python dependencies locally enables linting and autocompletion in
     `
 </details>
 
-#### Windows
+### Windows
 
 <details>
 <summary>Click to expand</summary>
@@ -78,7 +61,7 @@ Please refer to steps 1-5 in [Project Installation | Server (Django) | Without D
 
 </details>
 
-### Node.js
+## Node.js
 
 Please refer to steps 1-5 in [Project Installation | Application (Next.js) | Without Docker (recommended)](https://github.com/rubberdok/indok-web/wiki/Project-Installation#without-docker-recommended)
 
