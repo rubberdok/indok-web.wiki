@@ -1,5 +1,3 @@
-# Project Installation
-
 ## Table of Contents
 * [Preface](#preface)
 * [Prerequisites](#prerequisites)
