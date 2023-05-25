@@ -1,5 +1,3 @@
-# Local Development Setup
-
 ## Table of Contents
 
 - [Preface](#preface)
