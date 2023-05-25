@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ## Table of Contents
 
 - [Preface](#preface)
