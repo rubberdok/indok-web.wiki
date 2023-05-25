@@ -1,4 +1,4 @@
-# Local Development Setup and Workflow
+# Local Development Setup
 
 ## Table of Contents
 
