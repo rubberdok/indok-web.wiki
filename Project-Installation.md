@@ -66,7 +66,7 @@ If WSL is not an alternative for you, we recommend that you run the project with
 [Homebrew](https://brew.sh) is a package manager, which greatly simplifies and manages the installation of packages on your behalf. While it is not required, the installation instructions for MacOS will assume that you have Homebrew.
 
 ```shell
-$ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 </details>
 
@@ -80,7 +80,7 @@ To run the project with Docker, refer to [Microsoft's documentation for setting 
 ### Git
 #### MacOS
 ```shell
-$ brew install git
+brew install git
 ```
 
 #### Windows (contributions welcome)
@@ -100,35 +100,35 @@ Refer to [Getting started with Git](https://docs.github.com/en/get-started/getti
 
     * With Homebrew
     ```shell
-    $ brew install --cask docker
+    brew install --cask docker
     ```
 
-2. Using the command line (e.g. Terminal or CMD) navigate to the folder where you want to store the project on your computer, e.g. `$ mkdir -p dev/rubberdok && cd dev/rubberdok`.
+2. Using the command line (e.g. Terminal or CMD) navigate to the folder where you want to store the project on your computer, e.g. `mkdir -p dev/rubberdok && cd dev/rubberdok`.
 
 3. Clone the project and navigate to the project folder
     ```shell
-    $ git clone https://github.com/rubberdok/indok-web.git
-    $ cd indok-web
+    git clone https://github.com/rubberdok/indok-web.git
+    cd indok-web
     ```
 
 4. Build the project
     ```shell
-    $ docker compose build backend
+    docker compose build backend
     ```
 
 5. Run the project
     ```shell
-    $ docker compose up backend
+    docker compose up backend
     ```
 
 6. Migrate the database (i.e. create the tables needed for the server)
     ```shell
-    $ docker compose exec backend python manage.py migrate
+    docker compose exec backend python manage.py migrate
     ```
 
 7. Seed the database, which sets up some test users and example data.
     ```shell
-    $ docker compose exec backend python manage.py loaddata initial_data
+    docker compose exec backend python manage.py loaddata initial_data
     ```
 
 8. The server is now accessible on `localhost:8000/admin` and `localhost:8000/graphql` for the admin pages and GraphQL API, respectively.
@@ -143,12 +143,12 @@ This method requires you to manually keep your project structure up-to-date and 
 
 ##### Instructions
 
-1. Using PowerShell navigate to the folder where you want to store the project on your computer, e.g. `$ mkdir -p dev/rubberdok && cd dev/rubberdok`.
+1. Using PowerShell navigate to the folder where you want to store the project on your computer, e.g. `mkdir -p dev/rubberdok && cd dev/rubberdok`.
 
 2. Clone the project and navigate to the project folder
     ```shell
-    $ git clone https://github.com/rubberdok/indok-web.git
-    $ cd indok-web
+    git clone https://github.com/rubberdok/indok-web.git
+    cd indok-web
     ```
 
 ###### Setting up the PostgreSQL Database
@@ -184,13 +184,13 @@ If you still want to run Postgres without Docker, download and install it from h
 
 2. Install the project's Python version
     ```shell
-    $ pyenv install 3.9:latest
-    $ pyenv local 3.9:latest
+    pyenv install 3.9:latest
+    pyenv local 3.9:latest
     ```
 3. Set up and activate a virtual environment, a way of scoping Python packages so that you do not install them globally on your computer, which could lead to conflicts with other projects.
     ```shell
-    $ python -m venv .venv
-    $ source .\.venv\bin\activate
+    python -m venv .venv
+    source .\.venv\bin\activate
     ```
 
 4. Install dependencies
@@ -198,7 +198,7 @@ If you still want to run Postgres without Docker, download and install it from h
     
     2. Install Python packages
         ```shell
-        $ pip install -r backend/requirements/local.txt
+        pip install -r backend/requirements/local.txt
         ```
 
 5. Set environment variables
@@ -208,17 +208,17 @@ If you still want to run Postgres without Docker, download and install it from h
 
 6. Start the Django server
     ```shell
-    $ python backend/manage.py runserver
+    python backend/manage.py runserver
     ```
 
 7. Open a new shell (leaving the one running the server open), activate the virtual enviroment using `source .\.venv\bin\activate` and [migrate](https://en.wikipedia.org/wiki/Schema_migration) the database.
     ```shell
-    $ python backend/manage.py migrate
+    python backend/manage.py migrate
     ```
 
 8. Load example data and local users
     ```shell
-    $ python backend/mangage.py loaddata initial_data
+    python backend/mangage.py loaddata initial_data
     ```
 
 9. The server should now be running on `localhost:8000`. The admin page is accessible at `localhost:8000/admin`, and the GraphQL API at `localhost:8000/graphql`.
@@ -238,7 +238,7 @@ Unlike the server, our frontend application does not use Docker in production, a
         * Scroll down on that page to find `nvm-setup.exe`, and download it
         * Open the terminal **as administrator** (`PowerShell`/`Command Prompt`/`Windows Terminal`)
         * Use `cd` to navigate to where you downloaded the `.exe` file (e.g. `cd downloads`)
-        * Type `$ .\nvm-setup.exe`, and go through the installer
+        * Type `.\nvm-setup.exe`, and go through the installer
 
 2. Install and use the most recent long-term support (LTS) version of Node
     ```zsh
@@ -248,19 +248,19 @@ Unlike the server, our frontend application does not use Docker in production, a
 
 3. Install `yarn`, the package manager we use.
     ```shell
-    $ npm i -g yarn
+    npm i -g yarn
     ```
 
 4. Nagivate to `indok-web/frontend`
 
 5. Install dependencies
     ```shell
-    $ yarn
+    yarn
     ```
 
 6. Run the application
     ```shell
-    $ yarn dev
+    yarn dev
     ```
 
 7. The application should now be running at `localhost:3000`. To stop the application, press `CTRL/CMD + C` in the same shell.
@@ -275,12 +275,12 @@ Unlike the server, our frontend application does not use Docker in production, a
 
 2. Build the Docker image
     ```shell
-    $ docker compose build frontend
+    docker compose build frontend
     ```
 
 3. Start the Docker container
     ```shell
-    $ docker compose up frontend
+    docker compose up frontend
     ```
 
 7. The application should now be running at `localhost:3000`. To stop the application, press `CTRL/CMD + C` in the same shell.
